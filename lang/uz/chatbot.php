@@ -1,0 +1,33 @@
+<?php
+
+return [
+    'title' => 'Portfolio yordamchisi',
+    'subtitle' => 'Ilmiy faoliyat · Ta’lim · Kasbiy tajriba',
+    'open' => 'Suhbatni ochish',
+    'close' => 'Suhbatni yopish',
+    'minimize' => 'Suhbatni kichraytirish',
+    'maximize' => 'Suhbat oynasini kattalashtirish',
+    'restore' => 'Oynani avvalgi o‘lchamiga qaytarish',
+    'cancel' => 'Javobni bekor qilish',
+    'unread' => 'Suhbatni ochish, yangi javob bor',
+    'busy' => 'Javob tayyorlanmoqda. Uni kuting yoki bekor qiling.',
+    'reset' => 'Yangi suhbat',
+    'welcome' => 'Assalomu alaykum! Sayt muallifining ilmiy ishlari, darslari yoki kasbiy tajribasi haqida so‘rang.',
+    'placeholder' => 'Xabar yozing…',
+    'send' => 'Yuborish',
+    'working' => 'Javob tayyorlanmoqda…',
+    'queued' => 'Savolingiz navbatda…',
+    'queue_timeout' => 'Chatbot savolni navbatdan o‘z vaqtida ololmadi. Birozdan keyin qayta urinib ko‘ring.',
+    'failed' => 'Javobni yakunlab bo‘lmadi. Qayta urinib ko‘ring.',
+    'limited' => 'So‘rovlar soni oshib ketdi. Biroz kutib, qayta urinib ko‘ring.',
+    'expired' => 'Sessiya muddati tugadi. Sahifani yangilab, qayta urinib ko‘ring.',
+    'retry' => 'Qayta urinish',
+    'incomplete' => 'Javob uzunligi chegarasiga yetdi. Savolni aniqroq qilib qayta yuboring.',
+    'invalid' => '2 000 belgigacha matnli xabar kiriting.',
+    'questions' => [
+        'Muallif qaysi fanlardan dars beradi?',
+        'Muallifning qanday ilmiy nashrlari bor?',
+        'Muallifning kasbiy tajribasi haqida ayting.',
+        'Qanday ilmiy yutuqlar keltirilgan?',
+    ],
+];

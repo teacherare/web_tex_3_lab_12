@@ -1,0 +1,33 @@
+<?php
+
+return [
+    'title' => 'Portfolio assistant',
+    'subtitle' => 'Research · Teaching · Career',
+    'open' => 'Open chat',
+    'close' => 'Close chat',
+    'minimize' => 'Minimize chat',
+    'maximize' => 'Maximize chat',
+    'restore' => 'Restore chat window',
+    'cancel' => 'Cancel response',
+    'unread' => 'Open chat, new response',
+    'busy' => 'A response is already being prepared. Wait for it or cancel it.',
+    'reset' => 'New conversation',
+    'welcome' => 'Hello! Ask me about the site author\'s research, teaching or professional work.',
+    'placeholder' => 'Type your message…',
+    'send' => 'Send',
+    'working' => 'Preparing an answer…',
+    'queued' => 'Your question is in the queue…',
+    'queue_timeout' => 'The chatbot could not pick up your question in time. Please try again shortly.',
+    'failed' => 'I couldn’t finish the answer. Please try again.',
+    'limited' => 'Too many requests. Please wait a moment and try again.',
+    'expired' => 'Your session expired. Refresh the page and try again.',
+    'retry' => 'Try again',
+    'incomplete' => 'The answer reached its length limit. Try a narrower question.',
+    'invalid' => 'Enter a text message of up to 2,000 characters.',
+    'questions' => [
+        'What subjects does the author teach?',
+        'What are the author’s research publications?',
+        'Tell me about the author’s professional experience.',
+        'What scientific achievements are listed?',
+    ],
+];
